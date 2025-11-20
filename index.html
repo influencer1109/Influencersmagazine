@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Influencers Magazine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      color: #3a2f2a;
+      background: #f4eee9;
+    }
+    header {
+      background: white;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #eee;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      margin: 0;
+      font-size: 32px;
+      letter-spacing: 1px;
+    }
+    nav a {
+      margin-left: 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      font-family: 'Montserrat', sans-serif;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      transition: color 0.3s, transform 0.3s;
+    }
+    nav a:hover {
+      color: #b0857f;
+      transform: scale(1.05);
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e') center/cover no-repeat;
+      height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      position: relative;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.45);
+      top: 0;
+      left: 0;
+    }
+    .hero h2 {
+      position: relative;
+      font-family: 'Playfair Display', serif;
+      font-size: 56px;
+      max-width: 800px;
+      text-align: center;
+    }
+    section {
+      padding: 60px 40px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .articles {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+    .card {
+      background: white;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      transition: 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .card-content {
+      padding: 20px;
+    }
+    .card-content h3 {
+      margin: 0 0 10px;
+      font-family: 'Playfair Display', serif;
+    }
+    footer {
+      text-align: center;
+      padding: 40px;
+      background: #111;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>INFLUENCERS MAGAZINE</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#impacto">Impacto</a>
+      <a href="#bienestar">Bienestar</a>
+      <a href="#tendencias">Tendencias</a>
+      <a href="#entrevistas">Entrevistas</a>
+      <a href="#opinion">Opinión</a>
+      <a href="#comunidad">Comunidad</a>
+      <a href="#suscripciones">Suscripciones</a>
+      <a href="#publicidad">Publicidad</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <div class="hero" id="inicio">
+    <h2>Historias, tendencias y conversaciones que inspiran</h2>
+  </div>
+
+  <section id="impacto">
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 42px;">Influencer de Gran Impacto</h2>
+    <p>Perfiles que están cambiando la conversación social, creando tendencia y transformando comunidades enteras.</p>
+  </section>
+
+  <section id="bienestar">
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 42px;">Psicología & Bienestar</h2>
+    <p>Artículos enfocados en salud mental, crecimiento personal y equilibrio emocional.</p>
+  </section>
+
+  <section id="tendencias">
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 42px;">Tendencias</h2>
+    <p>Lo más nuevo en cultura, tecnología, estilo de vida y movimientos globales.</p>
+  </section>
+
+  <section id="entrevistas">
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 42px;">Entrevistas</h2>
+    <p>Conversaciones íntimas con personalidades influyentes que transforman industrias y mentes.</p>
+  </section>
+
+  <section id="opinion">
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 42px;">Opinión</h2>
+    <p>Voces que inspiran debate, reflexión y nuevas formas de ver el mundo.</p>
+  </section>
+
+  <section id="comunidad">
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 42px;">Comunidad</h2>
+    <p>Historias, proyectos y movimientos creados por nuestra audiencia global.</p>
+  </section>
+
+  <section id="suscripciones">
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 42px;">Suscripciones</h2>
+    <p>Únete a nuestra comunidad y recibe contenido exclusivo cada semana.</p>
+  </section>
+
+  <section id="publicidad">
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 42px;">Publicidad & Colaboraciones</h2>
+    <p>Colabora con INFLUENCERS MAGAZINE y alcanza a miles de lectores alrededor del mundo.</p>
+  </section>
+
+  <section id="contacto">
+    <h2 style="font-family: 'Playfair Display', serif; font-size: 42px;">Contacto</h2>
+    <p>Déjanos un mensaje o colabora con nosotros:</p>
+    <p>Email: contacto@influencersmagazine.com</p>
+  </section>
+
+  <footer>
+    © 2025 INFLUENCERS MAGAZINE — Todos los derechos reservados.
+  </footer>
+
+</body>
+</html>
